@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Quiz app</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+   <section id="lgn-page">
+      <div style="display:flex">
+         <div class="welcome-img"><img src="./img.jpg" alt=""></div>
+         <div class="login-page">
+            <h3>Sign up</h3>
+            <p class="sign-in">Sign Up to Join</p>
+            <h1>Full Name*</h1>
+            <input id="user-name" type="text" placeholder="Full Name" />
+
+            <h5>Email Id*</h5>
+            <input id="user-email" type="email" placeholder="xyz@gmail.com" />
+
+            <h4>Password*</h4>
+            <input id="user-password" type="password" placeholder="Password" />
+            <br>
+            <div><button id="login-button">Login</button></div>
+            <div><button id="signup-button">
+                  <img src="./google.png" alt="">
+                  Sign up with google
+               </button></div>
+            <div class="check-box">
+               <label class="checkbox">
+                  <input type="checkbox" id="checkbox">
+                  <span class="checkmark"></span>
+                  I accept <a href="#">Terms & condition</a>
+               </label>
+               <p id="new-login">Have an account? <a href="./login.html" class="login-link">login?</a></p>
+            </div>
+         </div>
+   </section>
+   <script src="signup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,109 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 33px;
+    border-bottom: 1px solid #CBCBCB;
+}
+
+.header img:first-child {
+    width: 190px;
+    height: 24px;
+}
+
+
+#log-img {
+    width: 40px;
+    height: 40px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+#start-quiz h2 {
+    margin: 30px 33px 10px;
+    font-size: 38px;
+    font-weight: 500;
+}
+
+#previous {
+    color: grey;
+}
+
+#start-quiz h3 {
+    margin-left: 33px;
+    margin-top: 30px;
+}
+
+/* Progress bar */
+.progress-container {
+    margin-left: 33px;
+    width: 90%;
+    background-color: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 20px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 10%;
+    background-color: #F3BD00;
+    text-align: center;
+    line-height: 20px;
+    color: white;
+}
+
+
+ol {
+    font-weight: 500;
+    margin-left: 55px;
+    padding: 0;
+}
+
+.option {
+    /* list-style: decimal inside; */
+    margin-bottom: 1px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 20%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.option:hover {
+    background-color: #F3BD00;
+
+}
+
+
+.option.selected {
+    background-color: yellowgreen;
+}
+
+
+
+/* Buttons */
+.button-container {
+    margin: 40px 33px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 90%;
+}
+
+button {
+    background: white;
+    border: none;
+    color: #0948B4;
+    font-size: 20px;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+button:hover {
+    text-decoration: underline;
+}
